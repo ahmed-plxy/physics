@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-lang="both">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d33">
+  <meta name="description" content="دليل عملي الفيزياء: شرح ست تجارب باللغتين العربية والإنجليزية، صور الأجهزة، القوانين، الأدوات، الوحدات، والخطوات العملية.">
+  <title>Physics Lab | دليل عملي الفيزياء</title>
+  <style>
+    :root{
+      --navy:#101d33;--navy2:#172a47;--blue:#2867d7;--cyan:#39b7c9;--ink:#17243a;--muted:#65748a;
+      --paper:#f4f7fb;--card:#fff;--line:#e4eaf2;--soft:#edf4ff;--green:#16866a;--amber:#a36a0b;
+      --shadow:0 14px 38px rgba(20,42,75,.08);--radius:20px;
+    }
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.7}
+    button,input,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(16,29,51,.96);backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
+    .top-inner{max-width:1240px;margin:auto;padding:12px 22px;display:flex;align-items:center;gap:18px;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:12px;min-width:230px}.brand-mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#43c4cf,#3a70e0);display:grid;place-items:center;font-weight:900;color:#07172b;font-size:20px}.brand-name{font-weight:800;font-size:15px;line-height:1.25}.brand-name small{display:block;color:#b8c8dc;font-weight:500;font-size:11px;margin-top:4px}
+    .nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.nav button,.lang-switch button{border:1px solid transparent;color:#d8e5f5;background:transparent;padding:8px 12px;border-radius:11px;font-size:13px}.nav button:hover,.nav button.active{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.12)}
+    .lang-switch{display:flex;gap:3px;background:rgba(255,255,255,.08);padding:3px;border-radius:13px;white-space:nowrap}.lang-switch button{font-size:12px;padding:7px 9px}.lang-switch button.active{background:#fff;color:var(--navy);font-weight:700}
+    .wrap{max-width:1240px;margin:auto;padding:26px 22px 64px}.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#11213b 0%,#193b63 54%,#17657a 100%);border-radius:28px;color:white;padding:34px 38px;box-shadow:var(--shadow);min-height:220px}.hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.12);border-radius:50%;width:360px;height:360px;left:-80px;top:-170px}.hero:after{width:240px;height:240px;left:110px;top:-95px;border-color:rgba(79,213,221,.22)}
+    .hero-content{position:relative;z-index:1;max-width:760px}.eyebrow{color:#7de0df;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.hero h1{font-size:clamp(27px,4vw,43px);line-height:1.25;margin:10px 0 10px}.hero p{color:#d2dfed;margin:0;max-width:690px}.hero-actions{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}.btn{border:0;border-radius:12px;padding:11px 16px;font-weight:800;font-size:13px;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.18s}.btn:hover{transform:translateY(-1px)}.btn-primary{background:#fff;color:#142847}.btn-glass{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#fff}.btn-blue{background:var(--blue);color:#fff}.btn-light{background:#edf3fb;color:#233b5e}.btn-outline{background:white;border:1px solid var(--line);color:#34445c}.btn-small{padding:8px 11px;font-size:12px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 25px}.stat{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:13px 16px;display:flex;align-items:center;gap:12px}.stat-icon{width:37px;height:37px;border-radius:12px;display:grid;place-items:center;background:#eef5ff;color:#2d64bd;font-size:19px}.stat strong{display:block;font-size:19px;line-height:1.1}.stat span{font-size:11px;color:var(--muted)}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:28px 0 14px}.section-head h2{font-size:22px;margin:0}.section-head p{color:var(--muted);font-size:13px;margin:3px 0 0}.filters{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:14px 0 18px}.search{position:relative;flex:1;min-width:220px}.search input{width:100%;border:1px solid var(--line);background:white;padding:12px 42px 12px 14px;border-radius:13px;outline:none;color:var(--ink)}.search input:focus{border-color:#83a9ed;box-shadow:0 0 0 3px rgba(45,103,215,.1)}.search span{position:absolute;right:14px;top:8px;color:#7c8ba1;font-size:19px}.filter-select{border:1px solid var(--line);background:white;border-radius:13px;padding:11px 13px;color:#34445c;min-width:145px}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.exp-card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 3px 14px rgba(20,42,75,.035);transition:.2s;display:flex;flex-direction:column}.exp-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#cbd9eb}.card-image{height:185px;background:#f7f9fc;display:flex;align-items:center;justify-content:center;padding:8px 20px;border-bottom:1px solid #edf1f6}.card-image img{max-height:100%;max-width:100%;width:100%;height:100%;object-fit:contain}.card-content{padding:17px 18px 18px;display:flex;flex-direction:column;flex:1}.tag{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;color:#285dad;background:#edf4ff;border:1px solid #e0ebfc;border-radius:999px;padding:5px 9px;width:max-content}.card-content h3{font-size:18px;margin:10px 0 3px;line-height:1.4}.english-title{font-size:12px;color:var(--muted);direction:ltr;text-align:right;margin:0 0 9px}.card-aim{color:#55667c;font-size:13px;margin:0 0 12px}.keyline{padding:9px 11px;background:#f5f8fc;border:1px dashed #d8e2ef;border-radius:11px;font-size:12px;color:#536a85;margin-top:auto}.keyline b{color:#1e4f94}.card-actions{display:flex;gap:8px;margin-top:13px}.card-actions .btn{flex:1}
+    .empty{padding:30px;text-align:center;color:var(--muted);background:#fff;border:1px dashed #cbd7e6;border-radius:16px;grid-column:1/-1}
+    .page{display:none}.page.active{display:block}.detail-top{display:grid;grid-template-columns:minmax(280px,.88fr) minmax(0,1.12fr);gap:22px;align-items:stretch;margin-bottom:20px}.detail-photo{background:#fff;border:1px solid var(--line);border-radius:20px;min-height:300px;display:grid;place-items:center;padding:15px}.detail-photo img{width:100%;height:310px;object-fit:contain}.detail-intro{background:linear-gradient(135deg,#132944,#1d4369);color:white;border-radius:20px;padding:27px;display:flex;flex-direction:column;justify-content:center}.detail-intro .tag{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.16);color:#a9f1ee}.detail-intro h2{font-size:29px;line-height:1.35;margin:12px 0 4px}.detail-intro .en-title{direction:ltr;text-align:right;color:#c2d5ea;font-size:14px}.detail-intro p{color:#d6e4f2;font-size:14px;margin:13px 0}.key-chips{display:flex;flex-wrap:wrap;gap:7px;margin:5px 0 16px}.key-chip{border:1px solid rgba(255,255,255,.2);color:#eaf4ff;border-radius:999px;padding:5px 10px;font-size:11px;background:rgba(255,255,255,.08)}
+    .detail-actions{display:flex;gap:8px;flex-wrap:wrap}.detail-actions .btn{font-size:12px;padding:9px 12px}
+    .content-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.panel{background:#fff;border:1px solid var(--line);border-radius:17px;padding:19px 20px;box-shadow:0 3px 12px rgba(20,42,75,.025)}.panel.full{grid-column:1/-1}.panel h3{display:flex;align-items:center;gap:9px;font-size:16px;margin:0 0 13px}.panel h3 .num{width:28px;height:28px;background:#edf4ff;color:#2d64bd;border-radius:9px;display:grid;place-items:center;font-size:13px}.bilingual{display:grid;grid-template-columns:1fr 1fr;gap:12px}.lang-block{border:1px solid #eaf0f7;background:#fbfcfe;border-radius:12px;padding:12px 13px}.lang-label{color:#6280a3;font-size:10px;font-weight:900;letter-spacing:.05em;margin-bottom:5px}.lang-block p{margin:0;font-size:13px;color:#31445d}.lang-en{direction:ltr;text-align:left}.lang-ar{direction:rtl;text-align:right}.formula-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.formula{background:#f7faff;border:1px solid #e2ebf7;border-radius:12px;padding:12px}.formula .formula-name{font-size:11px;color:#657b99;font-weight:700;margin-bottom:5px}.equation{font-family:Cambria,Georgia,serif;direction:ltr;text-align:center;font-size:19px;font-weight:700;color:#123c70;line-height:1.45;padding:5px 0;overflow-wrap:anywhere}.formula small{display:block;color:#7a8ba1;font-size:10px;text-align:center}.plain-list{margin:0;padding:0 20px 0 0}.plain-list li{padding:4px 0;color:#3e5068;font-size:13px}.plain-list.ltr{padding:0 18px 0 0;direction:ltr}.steps{display:flex;flex-direction:column;gap:10px}.step{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:start}.step-no{width:28px;height:28px;border-radius:9px;background:#eaf2ff;color:#2863bf;display:grid;place-items:center;font-size:12px;font-weight:900}.step-text{display:grid;grid-template-columns:1fr 1fr;gap:9px}.step-text p{margin:0;padding:9px 11px;background:#fafbfd;border:1px solid #edf1f6;border-radius:10px;font-size:12px;color:#42546b}.step-text .en{direction:ltr;text-align:left;color:#53677f}.note{border:1px solid #f0dfb7;background:#fff9ea;border-radius:13px;padding:12px 14px;color:#79581a;font-size:12px;display:flex;gap:10px}.note strong{display:block;margin-bottom:2px}.data-table{width:100%;border-collapse:collapse;font-size:12px}.data-table th{background:#f0f5fb;color:#49617e;font-weight:800;text-align:right}.data-table th,.data-table td{padding:9px 10px;border-bottom:1px solid #edf1f6}.data-table td:last-child,.data-table th:last-child{text-align:left;direction:ltr}.mini-pills{display:flex;flex-wrap:wrap;gap:7px}.mini-pills span{background:#f3f6fa;border:1px solid #e5ebf2;padding:6px 9px;border-radius:9px;color:#50657f;font-size:11px}
+    .compare-wrap{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:auto;box-shadow:var(--shadow)}.compare{width:100%;min-width:760px;border-collapse:collapse;font-size:12px}.compare th{background:#142a46;color:white;text-align:right;padding:13px}.compare td{padding:12px 13px;border-bottom:1px solid #edf1f6;vertical-align:top}.compare tr:nth-child(even) td{background:#fafbfd}.compare td:first-child{font-weight:800;color:#204f8e;white-space:nowrap}
+    .quiz-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px}.quiz-main,.quiz-side{background:#fff;border:1px solid var(--line);border-radius:18px;padding:21px;box-shadow:0 4px 18px rgba(20,42,75,.04)}.quiz-question{padding:17px 0;border-bottom:1px solid #edf1f6}.quiz-question:last-child{border-bottom:0}.quiz-question h3{font-size:15px;margin:0 0 12px}.options{display:grid;grid-template-columns:1fr 1fr;gap:8px}.option{border:1px solid #dce5ef;background:#fff;border-radius:11px;text-align:right;padding:10px 12px;font-size:12px;color:#3b4e65}.option:hover{border-color:#82a7e7;background:#f7faff}.option.selected{border-color:#2c69d3;background:#edf4ff;color:#1b4d9b;font-weight:800}.option.correct{border-color:#54ae8b;background:#effaf5;color:#116a4d}.option.wrong{border-color:#e49a9a;background:#fff3f3;color:#a33e3e}.quiz-feedback{font-size:12px;margin-top:9px;color:#61738a}.quiz-side h3{margin:0 0 9px;font-size:16px}.quiz-side p{font-size:12px;color:var(--muted);margin:0 0 14px}.random-card{background:linear-gradient(145deg,#eef5ff,#ecfbfa);border:1px solid #dcebf8;border-radius:15px;padding:15px;margin:15px 0}.random-card small{color:#607995}.random-card strong{display:block;font-size:18px;color:#1b416e;margin:4px 0}.score{font-size:29px;font-weight:900;color:#1d5fba;margin:5px 0}.footer{margin-top:38px;text-align:center;color:#8694a7;font-size:11px}.backtop{display:inline-flex;gap:6px;align-items:center;color:#536c8a;font-size:12px;margin-top:12px}
+    .toast{position:fixed;bottom:18px;left:18px;z-index:50;background:#132a46;color:#fff;padding:11px 15px;border-radius:12px;box-shadow:var(--shadow);font-size:12px;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}
+    html[data-lang="ar"] .lang-en,html[data-lang="ar"] .en-title,html[data-lang="ar"] .english-title{display:none!important}
+    html[data-lang="en"] .lang-ar,html[data-lang="en"] .detail-intro .lang-ar{display:none!important}
+    html[data-lang="en"] body{direction:ltr}html[data-lang="en"] .wrap{text-align:left}html[data-lang="en"] .section-head,html[data-lang="en"] .filters{direction:ltr}html[data-lang="en"] .data-table th{text-align:left}html[data-lang="en"] .plain-list{padding:0 18px 0 0}
+    @media(max-width:1000px){.top-inner{flex-wrap:wrap}.brand{min-width:0}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.detail-top{grid-template-columns:1fr 1fr}.quiz-layout{grid-template-columns:1fr 260px}}
+    @media(max-width:720px){.top-inner{padding:10px 14px;gap:9px}.brand-name{font-size:13px}.brand-mark{width:36px;height:36px}.nav{order:3;width:100%;justify-content:space-between}.nav button{padding:7px 8px;font-size:11px}.lang-switch{margin-inline-start:auto}.wrap{padding:17px 14px 46px}.hero{padding:25px 22px;border-radius:21px}.hero h1{font-size:28px}.stats{gap:7px}.stat{padding:10px 8px;gap:7px}.stat-icon{width:31px;height:31px}.stat strong{font-size:17px}.stat span{font-size:9px}.grid{grid-template-columns:1fr}.card-image{height:210px}.detail-top{grid-template-columns:1fr;gap:12px}.detail-photo{min-height:230px}.detail-photo img{height:230px}.detail-intro{padding:22px}.detail-intro h2{font-size:24px}.content-grid{grid-template-columns:1fr}.panel.full{grid-column:auto}.bilingual,.step-text{grid-template-columns:1fr}.formula-list{grid-template-columns:1fr 1fr}.quiz-layout{grid-template-columns:1fr}.options{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.filter-select{min-width:125px;flex:1}}
+    @media(max-width:390px){.formula-list{grid-template-columns:1fr}.lang-switch button{padding:6px 7px;font-size:10px}.brand-name small{font-size:9px}}
+    @media print{.topbar,.hero-actions,.filters,.card-actions,.detail-actions,.nav,.lang-switch,.footer,.btn,.toast{display:none!important}body{background:white}.wrap{max-width:none;padding:0}.page{display:block!important}.page:not(#detailPage){display:none!important}.detail-photo,.detail-intro,.panel,.compare-wrap{box-shadow:none;break-inside:avoid}.detail-intro{background:#eee;color:#111}.detail-intro p,.detail-intro .en-title{color:#333}.detail-intro .tag,.key-chip{color:#222;border-color:#aaa}.content-grid{gap:8px}.panel{padding:12px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="brand" href="#home" onclick="showPage('home')">
+        <div class="brand-mark">Φ</div>
+        <div class="brand-name">PHYSICS LAB <small>دليل عملي الفيزياء · Six Experiments</small></div>
+      </a>
+      <nav class="nav" aria-label="التنقل الرئيسي">
+        <button class="active" data-page="home" onclick="showPage('home')">التجارب</button>
+        <button data-page="comparePage" onclick="showPage('comparePage')">جدول المقارنة</button>
+        <button data-page="quizPage" onclick="showPage('quizPage')">اختبر نفسك</button>
+      </nav>
+      <div class="lang-switch" aria-label="اختيار اللغة">
+        <button class="active" data-lang-choice="both" onclick="setLang('both')">AR + EN</button>
+        <button data-lang-choice="ar" onclick="setLang('ar')">عربي</button>
+        <button data-lang-choice="en" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="homePage" class="page active">
+      <div class="hero">
+        <div class="hero-content">
+          <div class="eyebrow">PRACTICAL EXAM COMPANION</div>
+          <h1>افهم التجربة من شكل الجهاز<br>ونفّذها خطوة بخطوة</h1>
+          <p>دليل الست تجارب العملية: الهدف، القوانين، الأدوات، الوحدات، صورة الجهاز، وطريقة التنفيذ بالعربي والإنجليزي — في مكان واحد.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" onclick="scrollToExperiments()">ابدأ المراجعة <span>←</span></button>
+            <button class="btn btn-glass" onclick="pickRandom();showPage('quizPage')">اسحب تجربة عشوائية ⤮</button>
+          </div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="stat-icon">▦</div><div><strong>06</strong><span>تجارب كاملة</span></div></div>
+        <div class="stat"><div class="stat-icon">∑</div><div><strong>06</strong><span>صور أجهزة من ملفاتك</span></div></div>
+        <div class="stat"><div class="stat-icon">✓</div><div><strong>AR / EN</strong><span>شرح باللغتين</span></div></div>
+      </div>
+      <div class="section-head" id="experimentsAnchor">
+        <div><h2>اختار التجربة</h2><p>ابدأ من صورة الجهاز أو ابحث باسم التجربة أو الكلمة المفتاحية.</p></div>
+        <span class="tag">6 EXPERIMENTS</span>
+      </div>
+      <div class="filters">
+        <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="ابحث: جلسرين، زنبرك، EMF، Focal Length..." oninput="renderCards()"></label>
+        <select class="filter-select" id="categoryFilter" onchange="renderCards()">
+          <option value="all">كل التجارب</option><option value="mechanics">ميكانيكا</option><option value="fluids">خواص السوائل</option><option value="optics">بصريات</option><option value="thermal">حرارة وكهرباء</option>
+        </select>
+      </div>
+      <div class="grid" id="experimentGrid"></div>
+      <div class="panel" style="margin-top:18px">
+        <h3><span class="num">PDF</span> ملفات المعمل الأصلية · Original Lab Handouts</h3>
+        <p style="color:var(--muted);font-size:12px;margin-top:-5px">نسخ ملفات الـPDF الستة التي بُني عليها الدليل، متاحة للفتح والمراجعة دون إنترنت.</p>
+        <div class="mini-pills">
+          <a href="source_pdfs/01-Simple-Pendulum.pdf" download>↧ Simple Pendulum PDF</a>
+          <a href="source_pdfs/02-Hookes-Law.pdf" download>↧ Hooke’s Law PDF</a>
+          <a href="source_pdfs/03-Viscosity-Stokes-Law.pdf" download>↧ Viscosity PDF</a>
+          <a href="source_pdfs/04-Archimedes-Principle.pdf" download>↧ Archimedes PDF</a>
+          <a href="source_pdfs/05-Liquid-Lens.pdf" download>↧ Liquid Lens PDF</a>
+          <a href="source_pdfs/06-Thermocouple.pdf" download>↧ Thermocouple PDF</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="detailPage" class="page">
+      <div class="section-head">
+        <div><h2>تفاصيل التجربة</h2><p>راجع الصورة، ثم الهدف والقوانين، وبعدها نفّذ الخطوات بالترتيب.</p></div>
+        <button class="btn btn-light btn-small" onclick="showPage('home')">→ كل التجارب</button>
+      </div>
+      <div id="detailContent"></div>
+    </section>
+
+    <section id="comparePage" class="page">
+      <div class="section-head"><div><h2>جدول المقارنة السريع</h2><p>استخدمه لتحديد التجربة خلال ثوانٍ من شكل الجهاز أو كلمة السؤال.</p></div><button class="btn btn-light btn-small" onclick="showPage('home')">رجوع للتجارب</button></div>
+      <div class="compare-wrap"><table class="compare"><thead><tr><th>التجربة</th><th>شكل الجهاز / Apparatus</th><th>الهدف / Aim</th><th>الكلمة المفتاحية</th><th>القانون الأساسي</th></tr></thead><tbody id="compareBody"></tbody></table></div>
+      <div class="panel" style="margin-top:16px"><h3><span class="num">✦</span> افصل بين التجارب اللي ممكن تتلخبط</h3><div class="bilingual"><div class="lang-block lang-ar"><div class="lang-label">بالعربي</div><p><b>البندول:</b> كرة معلقة تتأرجح في الهواء.<br><b>اللزوجة:</b> كرة تسقط داخل جلسرين.<br><b>أرخميدس:</b> جسم يُغمر في الماء ويُقاس وزنه الظاهري.</p></div><div class="lang-block lang-en"><div class="lang-label">ENGLISH</div><p><b>Pendulum:</b> A bob swings in air.<br><b>Viscosity:</b> A sphere falls through glycerin.<br><b>Archimedes:</b> An object is immersed in water and its apparent weight is measured.</p></div></div></div>
+    </section>
+
+    <section id="quizPage" class="page">
+      <div class="section-head"><div><h2>اختبر نفسك</h2><p>تدريب على التعرف على التجربة من الوصف، الجهاز، أو القانون.</p></div><button class="btn btn-light btn-small" onclick="showPage('home')">رجوع للتجارب</button></div>
+      <div class="quiz-layout">
+        <div class="quiz-main">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><strong>Recognition Quiz · 6 Questions</strong><span class="tag" id="quizProgress">0 / 6 مجاب</span></div>
+          <div id="quizQuestions"></div>
+          <div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:16px"><button class="btn btn-blue" onclick="gradeQuiz()">صحّح إجاباتي</button><button class="btn btn-outline" onclick="resetQuiz()">إعادة الاختبار</button></div>
+          <div id="quizResult" aria-live="polite"></div>
+        </div>
+        <aside class="quiz-side">
+          <h3>سحب تجربة عشوائية</h3><p>عامل نفسك كأن الدكتور اختار ورقة عشوائيًا. حاول تفتكر التجربة من غير ما تفتح التفاصيل.</p>
+          <div class="random-card" id="randomCard"><small>التجربة المسحوبة</small><strong>لم يتم السحب بعد</strong><small>اضغط على الزر لبدء التدريب.</small></div>
+          <button class="btn btn-blue" style="width:100%" onclick="pickRandom()">اسحب تجربة عشوائية ⤮</button>
+          <button class="btn btn-outline" style="width:100%;margin-top:8px" onclick="openRandomDetails()">افتح شرح التجربة المسحوبة</button>
+          <div style="margin-top:20px;padding-top:16px;border-top:1px solid var(--line)"><h3>قاعدة الحفظ</h3><p>شكل الجهاز ← الكلمة المفتاحية ← القانون ← أول خطوة عملية.</p></div>
+        </aside>
+      </div>
+    </section>
+    <footer class="footer">تم إعداد هذا الدليل اعتمادًا على ملفات التجارب الست المرفوعة في المحادثة. <br>Physics Lab Study Guide · Offline-ready</footer>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script>
+  const experiments = [
+    {
+      id:'pendulum', cat:'mechanics', catAr:'ميكانيكا', catEn:'MECHANICS', titleAr:'تجربة البندول البسيط', titleEn:'Simple Pendulum Experiment',
+      image:'assets/pendulum.png', shortAr:'دراسة حركة البندول وتحديد عجلة الجاذبية الأرضية.', shortEn:'Study the motion of a simple pendulum and determine acceleration due to gravity.',
+      aimAr:'دراسة حركة البندول البسيط، وتحديد عجلة الجاذبية الأرضية g.', aimEn:'To study the motion of a simple pendulum and determine the acceleration due to gravity (g).',
+      keywords:['Oscillation','String','Bob','20 oscillations','Time period'], keyAr:'خيط + كرة معلقة + 20 ذبذبة', keyEn:'String + bob + 20 oscillations',
+      shapeAr:'قاعدة معدنية وعمود رأسي، يتدلى منه خيط في نهايته كرة معدنية. تتحرك الكرة ذهابًا وإيابًا في مستوى واحد، ويُستخدم Stopwatch لقياس الزمن.',
+      shapeEn:'A metallic base and vertical stand hold a thread with a metal bob. The bob swings to and fro in one plane, while a stopwatch measures the time.',
+      formulas:[
+        ['الزمن الدوري / Time period','T = 2π √(L / g)','زمن ذبذبة واحدة.'],
+        ['زمن 20 ذبذبة / 20 oscillations','T = t / 20','t هو الزمن الكلي لعشرين ذبذبة.'],
+        ['عجلة الجاذبية / Gravity','g = 4π² L / T²','يُستخدم بعد إيجاد T.'],
+        ['من ميل الرسم / Graph slope','Slope = Δ(T²) / ΔL   ;   g = 4π² / Slope','ارسم T² مقابل L مع توحيد الوحدات.'],
+        ['التردد / Frequency','f = 1 / T','وحدته Hz.']
+      ],
+      vars:[['L','طول البندول / Pendulum length'],['T','الزمن الدوري / Time period'],['t','زمن 20 ذبذبة / Time for 20 oscillations'],['g','عجلة الجاذبية / Gravity'],['f','التردد / Frequency']],
+      apparatus:['قاعدة معدنية من الحديد / Metallic base','عمود معدني بطول 1 m / 1 m metallic rod','مسطرة خشبية 1 m / 1 m wooden ruler','كرة معدنية متصلة بخيط / Metallic bob with string','ساعة إيقاف رقمية / Digital stopwatch'],
+      units:[['Length (L)','m أو cm'],['Time (t)','s'],['Time period (T)','s'],['Gravity (g)','m/s²'],['Frequency (f)','Hz']],
+      steps:[
+        ['اربط خطاف الكرة بأحد طرفي الخيط.','Tie the hook of the bob to one end of the thread.'],
+        ['ثبّت الطرف الآخر من الخيط بإحكام في مشبك الحامل المعدني.','Clamp the other end of the thread firmly to the retort stand.'],
+        ['قِس الطول من نقطة التعليق إلى مركز الكرة.','Measure the length from the suspension point to the centre of the bob.'],
+        ['اسحب الكرة بزاوية صغيرة حوالي 10° مع الرأسي.','Pull the bob to one side at an angle of about 10° to the vertical.'],
+        ['اترك الكرة تتأرجح في مستوى واحد.','Release the bob and allow it to oscillate in one plane.'],
+        ['استخدم ساعة الإيقاف لقياس زمن 20 ذبذبة كاملة.','Use a stopwatch to record the time for 20 complete oscillations.'],
+        ['كرر التجربة لأطوال مختلفة للخيط وسجل الزمن لكل طول.','Repeat the experiment for different pendulum lengths and record each time.'],
+        ['احسب T = t/20 ثم T²، وسجل النتائج في جدول.','Calculate T = t/20 and then T². Record the results in a table.']
+      ],
+      notes:[['قياس الطول','الطول L يُقاس من نقطة التعليق إلى مركز ثقل الكرة، وليس إلى أعلاها.'],['زاوية صغيرة','استخدم زاوية تقارب 10° حتى تتحقق شروط الاهتزازات الصغيرة المذكورة في الكتيب.'],['تجربة الزمن','المطلوب قياس 20 ذبذبة كاملة، ثم قسمة الزمن الكلي على 20.']],
+      practical:'ابدأ بقياس الطول، ثم الإزاحة الصغيرة، ثم توقيت 20 ذبذبة، ثم كرر لأطوال مختلفة.'
+    },
+    {
+      id:'hooke', cat:'mechanics', catAr:'ميكانيكا', catEn:'MECHANICS', titleAr:'تجربة قانون هوك', titleEn:"Hooke's Law Experiment",
+      image:'assets/hooke.png', shortAr:'تعيين ثابت القوة أو ثابت المرونة للزنبرك.', shortEn:'Determine the force constant or elastic constant of a spring.',
+      aimAr:'تحديد ثابت القوة أو ثابت المرونة للزنبرك.', aimEn:'Determining the force constant or elastic constant of a spring.',
+      keywords:['Spring constant','Extension','Elasticity','Mass','Force'], keyAr:'زنبرك + أوزان + استطالة', keyEn:'Spring + masses + extension',
+      shapeAr:'حامل معدني رأسي، زنبرك معلق بجواره مسطرة ومؤشر، وتُعلّق أوزان في نهاية الزنبرك لملاحظة الاستطالة.',
+      shapeEn:'A vertical metallic stand holds a spring beside a ruler and pointer. Slotted masses are hung from the spring to measure its extension.',
+      formulas:[
+        ['قانون هوك / Hooke’s law','F = −k x','الإشارة السالبة تعني أن قوة الزنبرك عكس اتجاه الإزاحة.'],
+        ['ثابت الزنبرك / Spring constant','k = ΔF / Δx','مقدار الميل في رسم القوة مقابل الاستطالة.'],
+        ['قوة الوزن / Weight force','F = m g','حوّل الكتلة من g إلى kg قبل الحساب.'],
+        ['ميل الرسم / Graph slope','Slope = ΔW / Δx = k','ارسم W (N) على المحور الرأسي و x (m) على الأفقي.']
+      ],
+      vars:[['F or W','القوة أو الوزن / Force or weight'],['k','ثابت الزنبرك / Spring constant'],['x','الاستطالة / Extension'],['m','الكتلة / Mass'],['g','عجلة الجاذبية / Gravity']],
+      apparatus:['نوابض حلزونية بمؤشرات / Spiral springs with pointers','أوزان مشقوقة حتى 100 g / Slotted masses (total set 100 g)','قاعدة معدنية / Metallic base','عمود معدني 50 cm / 50 cm metallic rod','مسطرة خشبية 50 cm / 50 cm wooden ruler'],
+      units:[['Mass (m)','kg (الكتلة بالجرام في مجموعة الأوزان ثم تُحوّل)'],['Force (F)','N'],['Extension (x)','m أو cm (للميل استخدم m)'],['Spring constant (k)','N/m'],['Gravity (g)','m/s²']],
+      steps:[
+        ['ثبّت الزنبرك في الحامل المعدني واضبط المسطرة أو المؤشر عند X = 0.','Fix the spring to the metallic stand and set the pointer scale at X = 0.'],
+        ['ابدأ بكتلة كلية 20 g كما يذكر الكتيب.','Start with a total mass of 20 g as stated in the manual.'],
+        ['قِس مقدار الإزاحة أو الاستطالة X الناتجة.','Measure the displacement or extension X.'],
+        ['زِد الكتلة تدريجيًا، وقِس الاستطالة عند كل حمل.','Increase the mass gradually and measure the extension for each load.'],
+        ['حوّل الكتلة إلى kg، ثم احسب الوزن F = mg بالنيوتن.','Convert mass into kg, then calculate the weight F = mg in newtons.'],
+        ['سجّل القوة والاستطالة في جدول.','Record the force and extension in a table.'],
+        ['ارسم العلاقة بين القوة والاستطالة، ثم احسب ميل الخط المستقيم.','Plot force against extension and calculate the slope of the straight line.'],
+        ['الميل يعطي ثابت الزنبرك k.','The slope gives the spring constant k.']
+      ],
+      notes:[['كتلة الحامل','كتلة الحامل 10 g ويجب إضافتها في الحساب. يبدأ الكتيب بكتلة كلية 20 g: الحامل 10 g + وزن إضافي 10 g.'],['تحويل الكتلة','لا تستخدم g مباشرة في F=mg؛ حوّلها إلى kg أولًا، ثم اضرب في g.'],['إشارة القانون','قانون هوك يكتب F = −kx، لكن عند حساب ثابت الزنبرك من الميل نستخدم مقدار القوة والاستطالة.']],
+      practical:'صفّر المؤشر أولًا، ثم علّق أوزانًا متدرجة، وقِس الاستطالة، وبعدها احسب الوزن والميل.'
+    },
+    {
+      id:'viscosity', cat:'fluids', catAr:'خواص السوائل', catEn:'FLUIDS', titleAr:'تجربة معامل اللزوجة', titleEn:"Viscosity Coefficient Experiment · Stokes’ Law",
+      image:'assets/viscosity.png', shortAr:'تحديد معامل لزوجة سائل باستخدام سقوط كرات معدنية في الجلسرين.', shortEn:'Determine a liquid’s viscosity using falling spheres in glycerin and Stokes’ law.',
+      aimAr:'تحديد معامل اللزوجة لسائل معين.', aimEn:'Determination of the viscosity coefficient of a liquid.',
+      keywords:['Glycerin','Stokes’ law','Falling sphere','Terminal velocity','Micrometer'], keyAr:'أنبوبة جلسرين + كرة ساقطة + زمن', keyEn:'Glycerin tube + falling sphere + time',
+      shapeAr:'أنبوبة زجاجية طويلة مثبتة رأسيًا ومملوءة بالجلسرين، عليها علامتان A وB. تُسقط كرة معدنية داخل السائل ويُقاس زمن انتقالها بين العلامتين.',
+      shapeEn:'A long vertical glass tube filled with glycerin has two marks A and B. A metal sphere falls through the liquid and its travel time between the marks is measured.',
+      formulas:[
+        ['السرعة / Velocity','v = L / t','L المسافة بين العلامتين، وt زمن المرور.'],
+        ['قانون ستوكس / Stokes’ law','F = 6π η r v','قوة المقاومة على الكرة في العلاقة المذكورة بالكتيب.'],
+        ['معامل اللزوجة / Viscosity','η = 2 g r² (ρ₁ − ρ₂) / (9 v)','ρ₁ كثافة الكرة، وρ₂ كثافة السائل.'],
+        ['الرسم البياني / Graph','Plot v against r²','استخرج الميل ثم استخدمه في حساب η.']
+      ],
+      vars:[['η','معامل اللزوجة / Viscosity coefficient'],['r','نصف قطر الكرة / Sphere radius'],['ρ₁','كثافة الكرة / Sphere density'],['ρ₂','كثافة السائل / Liquid density'],['v','السرعة / Velocity'],['L, t','المسافة والزمن / Distance and time']],
+      apparatus:['حامل معدني بقضيب وحلقات / Metallic holder with rod and rings','أنبوبة زجاجية طولها 110 أو 120 cm / Glass tube, 110 or 120 cm','مسطرة خشبية 1 m / 1 m wooden ruler','ميكرومتر 0–25 mm / Micrometer screw gauge','ساعة إيقاف رقمية / Digital stopwatch','كرات معدنية بأقطار مختلفة / Metal spheres of different diameters','جلسرين / Glycerin','مغناطيس خطافي / Hook magnet'],
+      units:[['Radius (r)','cm في نظام CGS أو m في SI'],['Distance (L)','cm أو m'],['Time (t)','s'],['Velocity (v)','cm/s أو m/s'],['Density (ρ)','g/cm³ أو kg/m³'],['Viscosity (η)','Poise في CGS أو Pa·s في SI']],
+      steps:[
+        ['املأ الأنبوبة الزجاجية بالجلسرين.','Fill the measuring cylinder with glycerin.'],
+        ['حدد علامتين: الأولى أسفل سطح السائل بمسافة كافية، والثانية قرب أسفل الأنبوبة، ثم قِس المسافة L بينهما.','Mark a start point well below the liquid surface and an end point near the bottom; measure distance L.'],
+        ['قِس قطر كل كرة بالميكرومتر واحسب نصف قطرها r = d/2.','Measure each sphere diameter with the micrometer and calculate r = d/2.'],
+        ['أسقط الكرة داخل الجلسرين.','Drop the sphere into the glycerin.'],
+        ['سجّل الزمن اللازم لانتقال الكرة بين العلامتين.','Record the time required for the sphere to travel between the marks.'],
+        ['احسب سرعة الكرة v = L/t.','Calculate the sphere velocity using v = L/t.'],
+        ['ارسم العلاقة بين r² والسرعة v واستخرج ميل الخط.','Plot r² against velocity v and find the slope of the line.'],
+        ['عوّض في قانون ستوكس لحساب معامل اللزوجة η.','Substitute into Stokes’ law to calculate the viscosity coefficient η.']
+      ],
+      notes:[['قيم الكثافة في الكتيب','كثافة الفولاذ للكرات = 7.7 g/cm³، وكثافة الجلسرين = 1.26 g/cm³.'],['السرعة النهائية','العلامة الأولى تكون على مسافة أسفل سطح السائل حتى تصل الكرة إلى السرعة النهائية قبل بدء التوقيت.'],['وحدات متسقة','لا تخلط وحدات CGS مع SI داخل نفس التعويض؛ استخدم cm وs وg/cm³ مع Poise، أو وحدات SI كلها.']],
+      practical:'املأ الأنبوبة، حدّد مسافة L، قِس قطر الكرة، أسقطها، قِس الزمن، ثم احسب v واللزوجة.'
+    },
+    {
+      id:'archimedes', cat:'fluids', catAr:'خواص السوائل', catEn:'FLUIDS', titleAr:'تجربة مبدأ أرخميدس', titleEn:"Archimedes’ Principle Experiment",
+      image:'assets/archimedes.png', shortAr:'التحقق من قوة الطفو وقياس الوزن النوعي أو كثافة السائل.', shortEn:'Verify buoyancy and determine a solid’s specific-weight ratio or a liquid’s density.',
+      aimAr:'تحديد الوزن النوعي لجسم صلب، والتحقق من مبدأ أرخميدس، وتحديد كثافة الماء أو عينة سائلة.', aimEn:'Determine the specific weight of a solid body, verify Archimedes’ principle, and determine the density of water or another liquid sample.',
+      keywords:['Buoyancy','Apparent weight','Dynamometer','Displaced liquid','Overflow vessel'], keyAr:'ميزان زنبركي + جسم مغمور في الماء + قوة طفو', keyEn:'Dynamometer + immersed object + buoyancy',
+      shapeAr:'ميزان زنبركي (Dynamometer) معلّق به جسم صلب، وأسفله وعاء ماء أو وعاء فائض. يُرفع الوعاء أو يُخفض حتى يُغمر الجسم، فتقل قراءة الميزان بسبب قوة الطفو.',
+      shapeEn:'A dynamometer suspends a solid object above a water vessel or overflow vessel. The vessel is raised until the object is immersed; the scale reading decreases due to buoyancy.',
+      formulas:[
+        ['مبدأ أرخميدس / Archimedes’ principle','B = ρfluid Vdisplaced g','قوة الطفو تساوي وزن السائل المزاح.'],
+        ['الوزن الظاهري / Apparent weight','Wapparent = Wobject − B','القراءة أثناء غمر الجسم.'],
+        ['قوة الطفو / Buoyant force','B = Wobject − Wapparent','الفرق بين الوزن الحقيقي والظاهري.'],
+        ['أسطوانة مغمورة / Immersed cylinder','V = A h  ;  B = ρ A h g','A مساحة المقطع، h ارتفاع الجزء المغمور.'],
+        ['الكثافة من الميل / Density from slope','Slope(B vs V) = ρg  ;  ρ = Slope/g','ارسم B على Y وV على X.'],
+        ['النسبة في الكتيب / Manual ratio','m₁ / (m₁ − m₂)','هذه هي الصيغة التي يسميها الكتيب Specific weight.']
+      ],
+      vars:[['B','قوة الطفو / Buoyant force'],['ρ','كثافة السائل / Fluid density'],['V','الحجم المزاح / Displaced volume'],['Wobject','الوزن الحقيقي / Actual weight'],['Wapparent','الوزن الظاهري / Apparent weight'],['A, h','مساحة المقطع والارتفاع / Area and height']],
+      apparatus:['ميزان زنبركي 2 N / 2 N dynamometer','وعاء ذو فتحة فائض / Overflow vessel','قاعدة معدنية مع عمود 1 m / Metallic base with 1 m rod','حامل متعدد المشابك / Metallic multi-clamp','رافعة معملية اختيارية / Optional laboratory jack','جسم صلب أو أسطوانة معدنية / Solid body or metal cylinder'],
+      units:[['Weight (W)','N'],['Buoyant force (B)','N'],['Mass (m)','kg أو g حسب القراءة'],['Volume (V)','m³ أو cm³'],['Density (ρ)','kg/m³ أو g/cm³'],['Area (A)','m² أو cm²'],['Height (h)','m أو cm'],['Specific weight (γ)','N/m³']],
+      steps:[
+        ['املأ الوعاء بالماء وضعه فوق الرافعة أو أسفل الجسم المعلّق.','Fill the vessel with water and place it on the laboratory jack or below the suspended object.'],
+        ['علّق الجسم الصلب في الميزان الزنبركي وسجّل قراءته في الهواء m₁ أو W₀.','Hang the solid body from the spring scale and record its reading in air, m₁ or W₀.'],
+        ['ارفع الوعاء حتى يُغمر الجسم في الماء دون أن يلامس القاع.','Raise the vessel until the body is immersed in water without touching the bottom.'],
+        ['سجّل قراءة الميزان الجديدة في الماء m₂ أو الوزن الظاهري Wₐ.','Record the new scale reading in water: m₂ or apparent weight Wₐ.'],
+        ['في طريقة الوزن النوعي، عوّض في الصيغة m₁/(m₁−m₂).','For the specific-weight method, substitute into m₁/(m₁−m₂).'],
+        ['في طريقة كثافة السائل، غيّر ارتفاع الجزء المغمور h وسجّل القراءة عند كل ارتفاع.','For the liquid-density method, vary the immersed height h and record the scale reading each time.'],
+        ['احسب V = Ah ثم B = W₀ − Wₐ لكل قراءة.','Calculate V = Ah and B = W₀ − Wₐ for each reading.'],
+        ['ارسم B مقابل V، ثم احسب الكثافة من ρ = Slope/g.','Plot B against V and calculate density using ρ = Slope/g.']
+      ],
+      notes:[['الصيغتان','الكتيب يعرض مسارين: النسبة m₁/(m₁−m₂) لتجربة الوزن النوعي، ومسار الرسم B مقابل V لتحديد كثافة السائل.'],['ملاحظة علمية على الاسم','الصيغة m₁/(m₁−m₂) كما هي مكتوبة في الكتيب نسبة بلا وحدة. احتفظ بها كما يطلب ملف العملي، ولا تخلطها مع الوزن النوعي بوحدته الفيزيائية N/m³.'],['قراءة الميزان','الوزن الظاهري أثناء الغمر أقل من الوزن في الهواء؛ الفرق بينهما هو قوة الطفو.']],
+      practical:'سجّل قراءة الجسم في الهواء، ثم في الماء. الفرق = قوة الطفو. وللكثافة: كرر لأحجام مغمورة مختلفة وارسم B مقابل V.'
+    },
+    {
+      id:'liquidlens', cat:'optics', catAr:'بصريات', catEn:'OPTICS', titleAr:'تجربة العدسة السائلة', titleEn:'Liquid Lens Experiment',
+      image:'assets/liquid_lens.png', shortAr:'تحديد البعد البؤري وقوة العدسة السائلة ومعامل الانكسار.', shortEn:'Determine the focal length, optical power, and refractive index of a liquid lens.',
+      aimAr:'تحديد القوة البصرية للعدسة السائلة ومعامل الانكسار n لمادة معينة.', aimEn:'Determine the power of a liquid lens and the refractive index (n) of a substance.',
+      keywords:['Focal length','Convex lens','Plane mirror','Refractive index','Moving arrow'], keyAr:'عدسة محدبة + مرآة مستوية + سائل + سهم', keyEn:'Convex lens + plane mirror + liquid + arrow',
+      shapeAr:'قاعدة وعمود رأسي، سهم متحرك أمام عدسة محدبة موضوعة على مرآة مستوية. توضع قطرات السائل بين العدسة والمرآة لتكوين عدسة سائلة.',
+      shapeEn:'A base and vertical stand hold a movable arrow in front of a convex lens resting on a plane mirror. Drops of liquid are placed between the lens and mirror to form a liquid lens.',
+      formulas:[
+        ['العدستان المركبتان / Combination','1/F = 1/f₁ + 1/fL','F بعد المجموعة، f₁ للعدسة الزجاجية، fL للعدسة السائلة.'],
+        ['نصف قطر التكور / Radius','r = (n − 1) × f','صيغة الكتيب للماء؛ n للماء = 1.33.'],
+        ['معامل انكسار الكيروسين / Kerosene index','nk = 1 + r/Fk','Fk هو البعد البؤري المقاس للكيروسين وفق الكتيب.'],
+        ['القوة البصرية / Optical power','P = 1/f (m)','عند استخدام f بالمتر تكون الوحدة Diopter (D).']
+      ],
+      vars:[['F','بعد بؤري للمجموعة / Combination focal length'],['f₁','بعد العدسة المحدبة / Convex lens focal length'],['fL','بعد العدسة السائلة / Liquid lens focal length'],['r','نصف قطر التكور / Radius of curvature'],['n','معامل الانكسار / Refractive index'],['Fk','بعد الكيروسين البؤري / Kerosene focal length']],
+      apparatus:['عدسة محدبة بعدها البؤري 20 cm / Convex lens, 20 cm focal length','مرآة مستوية 10 × 10 cm² / Plane mirror','قاعدة معدنية / Metallic base','عمود معدني 50 cm / 50 cm metallic rod','مشبك متعدد بسهم متحرك / Multi-clamp with moving arrow','مسطرة / Ruler','250 ml من سائل غير معروف / 250 ml unknown liquid; water and kerosene are used in the method'],
+      units:[['Focal length (f, F)','cm أو m'],['Radius (r)','cm أو m'],['Refractive index (n)','بلا وحدة / Dimensionless'],['Optical power (P)','Diopter (D) when f is in metres']],
+      steps:[
+        ['ضع العدسة المحدبة مباشرة على المرآة المستوية.','Put the convex lens directly on the plane mirror.'],
+        ['حرّك السهم لأعلى وأسفل حتى تتطابق الصورة مع السهم.','Move the arrow up and down until the image coincides with the arrow.'],
+        ['قِس المسافة بين العدسة والسهم؛ وهي البعد البؤري f₁ للعدسة المحدبة.','Measure the distance from the lens to the arrow; this is the convex lens focal length f₁.'],
+        ['ضع بعض قطرات السائل على المرآة، ثم ضع العدسة المحدبة فوقها.','Put a few drops of liquid on the plane mirror, then place the convex lens on it.'],
+        ['قِس البعد البؤري F للمجموعة بنفس طريقة تطابق الصورة والسهم.','Measure the combination focal length F using the same image-arrow coincidence method.'],
+        ['احسب البعد البؤري للعدسة السائلة من 1/F = 1/f₁ + 1/fL.','Calculate the liquid lens focal length using 1/F = 1/f₁ + 1/fL.'],
+        ['احسب نصف قطر التكور r باستخدام العلاقة المعطاة في الكتيب.','Calculate the radius of curvature r using the relation given in the manual.'],
+        ['استخدم الماء أولًا؛ ثم ضع الكيروسين وقِس Fk.','Use water first; then use kerosene and measure Fk.'],
+        ['احسب معامل انكسار الكيروسين من nk = 1 + r/Fk.','Calculate the refractive index of kerosene using nk = 1 + r/Fk.']
+      ],
+      notes:[['تكوين العدسة','الكتيب يوضح أن وضع العدسة المحدبة على طبقة السائل ينتج مجموعة من عدسة زجاجية محدبة وعدسة سائلة مستوية-مقعرة.'],['الإشارات','قد تظهر قيم سالبة للأبعاد البؤرية في النتائج بسبب طبيعة العدسة السائلة المقعرة. احتفظ بإشارة البعد البؤري وفق نظام الإشارات المستخدم في المعمل.'],['الماء','قيمة معامل انكسار الماء المذكورة في الكتيب هي 1.33.']],
+      practical:'قِس f₁ أولًا بدون سائل، ثم أضف السائل وقِس F، وبعدها احسب fL وr ثم nk للكيروسين.'
+    },
+    {
+      id:'thermocouple', cat:'thermal', catAr:'حرارة وكهرباء', catEn:'THERMAL & ELECTRICITY', titleAr:'تجربة الثرموكابل', titleEn:'Thermocouple Experiment',
+      image:'assets/thermocouple.png', shortAr:'دراسة العلاقة بين درجة الحرارة والجهد الحراري وتحديد معامل سيبك.', shortEn:'Study the relation between temperature and thermal EMF and determine the Seebeck coefficient.',
+      aimAr:'تحديد العلاقة بين درجة الحرارة المقاسة والقوة الدافعة الكهربية الحرارية المتولدة، وتحديد معامل سيبك ودرجة حرارة الغرفة.', aimEn:'Find the relation between measured temperature and thermal EMF, determine the Seebeck coefficient, and determine room temperature.',
+      keywords:['EMF','Seebeck coefficient','Voltage','Temperature','Multimeter','Hotplate'], keyAr:'سخان + ماء + ترمومتر + ملتيميتر + جهد', keyEn:'Hotplate + water + thermometer + multimeter + voltage',
+      shapeAr:'سخان كهربائي فوقه كأس ماء، بداخله ترمومتر ومسبار الثرموكابل. يتصل الثرموكابل بملتيميتر رقمي لقياس فرق الجهد أثناء تسخين الماء.',
+      shapeEn:'A beaker of water sits on a hotplate. A thermometer and thermocouple probe are placed in the water, while the thermocouple is connected to a digital multimeter to measure voltage during heating.',
+      formulas:[
+        ['العلاقة الأساسية / Basic relation','EMF ∝ ΔT','الجهد الحراري يتناسب مع فرق درجة الحرارة بين الوصلتين.'],
+        ['معامل سيبك / Seebeck coefficient','S = ΔV / ΔT','يساوي ميل منحنى Voltage مقابل Temperature.'],
+        ['الرسم البياني / Graph','Y-axis: Voltage (mV) · X-axis: Temperature (°C)','الميل = معامل سيبك. تقاطع الخط مع محور X يعطي درجة حرارة الغرفة وفق الكتيب.']
+      ],
+      vars:[['EMF or V','القوة الدافعة الكهربية / Electromotive force'],['ΔT','فرق درجة الحرارة / Temperature difference'],['ΔV','فرق الجهد / Voltage difference'],['S','معامل سيبك / Seebeck coefficient']],
+      apparatus:['سخان كهربائي / Hotplate','ترمومتر رقمي 0–100 °C / Digital thermometer, 0–100 °C','ثرموكابل K-type 0–1000 °C / K-type thermocouple, 0–1000 °C','ساعة إيقاف رقمية / Digital stopwatch','كأس زجاجي 500 ml / 500 ml glass beaker','ملتيميتر رقمي / Digital multimeter'],
+      units:[['Temperature (T)','°C'],['Voltage (V)','mV أو V'],['Seebeck coefficient (S)','μV/°C أو mV/°C أو V/°C'],['Time','s']],
+      steps:[
+        ['ضع كأس الماء فوق السخان الكهربائي.','Put the beaker containing water on the hotplate.'],
+        ['وصّل الثرموكابل بالملتيميتر الذي يعمل كفولتميتر.','Connect the thermocouple to the multimeter / voltmeter.'],
+        ['ضع الترمومتر والثرموكابل داخل الماء.','Put the thermometer and thermocouple into the water.'],
+        ['ابدأ تسخين الماء.','Begin heating the water.'],
+        ['سجّل قراءة الترمومتر وقراءة الفولتميتر في نفس اللحظة.','Record the thermometer and voltmeter readings at the same time.'],
+        ['كرر القياس عند درجات حرارة مختلفة.','Repeat the readings at different temperatures.'],
+        ['رتّب القراءات في جدول.','Tabulate your results.'],
+        ['ارسم الجهد على المحور Y ودرجة الحرارة على المحور X.','Plot voltage on the Y-axis and temperature on the X-axis.'],
+        ['احسب الميل؛ وهو معامل سيبك.','Calculate the slope; it equals the Seebeck coefficient.'],
+        ['حدد تقاطع الخط مع محور X لتقدير درجة حرارة الغرفة كما في الكتيب.','Use the line’s X-axis intercept to determine room temperature, as described in the manual.']
+      ],
+      notes:[['التركيب النظري','النظرية في الملف تشرح ثرموكابل مكوّنًا من معدنين مختلفين، مع وصلة مرجعية في خليط ثلجي ووصلة عند درجة الحرارة المقاسة.'],['خطوات التنفيذ','قائمة المتطلبات وخطوات التنفيذ في الصفحة العملية تذكر الماء والسخان والترمومتر والملتيميتر، ولا تذكر حمامًا ثلجيًا ضمن خطوات التنفيذ.'],['قيمة مرجعية','يعرض الملف قيمة مقبولة لمعامل سيبك تقارب 40 μV/°C، ودرجة حرارة غرفة تقارب 25 °C في المثال.']],
+      practical:'وصّل الثرموكابل بالملتيميتر، ضع المسبار والترمومتر في الماء، سخّن الماء، وسجّل V وT معًا ثم احسب الميل.'
+    }
+  ];
+
+  const questions = [
+    {q:'أنبوبة طويلة بها جلسرين، وكرات معدنية تسقط داخلها. ما التجربة؟',opts:['Simple Pendulum','Viscosity','Archimedes','Hooke’s Law'],a:1,why:'الجلسرين والكرة الساقطة وقياس زمنها هي علامات تجربة اللزوجة.'},
+    {q:'تعلّق أوزانًا في زنبرك وتقيس الاستطالة مع كل وزن. ما التجربة؟',opts:['Hooke’s Law','Liquid Lens','Thermocouple','Archimedes'],a:0,why:'Spring + Extension = Hooke’s Law.'},
+    {q:'كرة معلقة بخيط وتحتاج توقيت 20 ذبذبة كاملة. ما التجربة؟',opts:['Viscosity','Archimedes','Simple Pendulum','Thermocouple'],a:2,why:'الكرة والخيط والذبذبات وزمن 20 اهتزازة تخص البندول البسيط.'},
+    {q:'تقيس قراءة Dynamometer في الهواء ثم بعد غمر الجسم في الماء. ما التجربة؟',opts:['Liquid Lens','Archimedes','Hooke’s Law','Pendulum'],a:1,why:'فرق الوزن الحقيقي والوزن الظاهري يساوي قوة الطفو.'},
+    {q:'تستخدم Plane Mirror وعدسة محدبة وسهمًا متحركًا. ما التجربة؟',opts:['Thermocouple','Viscosity','Liquid Lens','Hooke’s Law'],a:2,why:'المرآة والعدسة والسهم تستخدم لتحديد البعد البؤري في تجربة العدسة السائلة.'},
+    {q:'تسخّن الماء وتسجل Voltage وTemperature في نفس الوقت. ما التجربة؟',opts:['Archimedes','Thermocouple','Pendulum','Viscosity'],a:1,why:'قياس الجهد مقابل درجة الحرارة وحساب Seebeck coefficient هو الثرموكابل.'}
+  ];
+  let lastRandom = null;
+  let quizAnswers = {};
+  let quizGraded = false;
+
+  function setLang(mode){document.documentElement.dataset.lang=mode;document.querySelectorAll('[data-lang-choice]').forEach(b=>b.classList.toggle('active',b.dataset.langChoice===mode));}
+  function showPage(id){const pageId=(id==='home'?'homePage':id==='detail'?'detailPage':id);document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(pageId)?.classList.add('active');document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===pageId));window.scrollTo({top:0,behavior:'smooth'});}
+  function scrollToExperiments(){document.getElementById('experimentsAnchor').scrollIntoView({behavior:'smooth',block:'start'});}
+  function renderCards(){
+    const q=(document.getElementById('searchInput')?.value||'').trim().toLowerCase();const cat=document.getElementById('categoryFilter')?.value||'all';
+    const items=experiments.filter(e=>(cat==='all'||e.cat===cat)&&(!q||[e.titleAr,e.titleEn,e.shortAr,e.shortEn,e.keyAr,e.keyEn,...e.keywords,...e.apparatus].join(' ').toLowerCase().includes(q)));
+    const grid=document.getElementById('experimentGrid');
+    if(!items.length){grid.innerHTML='<div class="empty">مفيش نتيجة مطابقة. جرّب كلمة زي: Glycerin أو Spring أو EMF.</div>';return;}
+    grid.innerHTML=items.map(e=>`<article class="exp-card"><div class="card-image"><img src="${e.image}" alt="صورة جهاز ${e.titleAr}" loading="lazy"></div><div class="card-content"><span class="tag">${e.catAr} · ${e.catEn}</span><h3 class="lang-ar">${e.titleAr}</h3><p class="english-title lang-en">${e.titleEn}</p><p class="card-aim"><span class="lang-ar">${e.shortAr}</span><br class="lang-en"><span class="lang-en">${e.shortEn}</span></p><div class="keyline"><b>المفتاح:</b> ${e.keyAr}<br><span class="lang-en"><b>Key:</b> ${e.keyEn}</span></div><div class="card-actions"><button class="btn btn-blue" onclick="openExperiment('${e.id}')">افتح الشرح ←</button><button class="btn btn-outline" onclick="pickSpecific('${e.id}')">اختبرني</button></div></div></article>`).join('');
+  }
+  function openExperiment(id){const e=experiments.find(x=>x.id===id);if(!e)return;showPage('detail');renderDetail(e);}
+  function renderDetail(e){
+    const formulas=e.formulas.map((f,i)=>`<div class="formula"><div class="formula-name">${f[0]}</div><div class="equation">${f[1]}</div><small>${f[2]}</small></div>`).join('');
+    const apparatus=e.apparatus.map(x=>`<li>${x}</li>`).join('');
+    const units=e.units.map(x=>`<tr><td>${x[0]}</td><td>${x[1]}</td></tr>`).join('');
+    const steps=e.steps.map((s,i)=>`<div class="step"><div class="step-no">${i+1}</div><div class="step-text"><p class="lang-ar">${s[0]}</p><p class="en lang-en">${s[1]}</p></div></div>`).join('');
+    const notes=e.notes.map(n=>`<div class="note" style="margin-bottom:9px"><span>⚑</span><div><strong>${n[0]}</strong>${n[1]}</div></div>`).join('');
+    const vars=e.vars.map(v=>`<tr><td><b>${v[0]}</b></td><td>${v[1]}</td></tr>`).join('');
+    document.getElementById('detailContent').innerHTML=`
+      <div class="detail-top"><div class="detail-photo"><img src="${e.image}" alt="صورة جهاز ${e.titleAr}"></div><div class="detail-intro"><span class="tag">${e.catAr} · ${e.catEn}</span><h2 class="lang-ar">${e.titleAr}</h2><div class="en-title lang-en">${e.titleEn}</div><p><span class="lang-ar">${e.aimAr}</span><br><span class="lang-en">${e.aimEn}</span></p><div class="key-chips">${e.keywords.map(k=>`<span class="key-chip">${k}</span>`).join('')}</div><div class="detail-actions"><button class="btn btn-primary" onclick="window.print()">طباعة التجربة ⎙</button><button class="btn btn-glass" onclick="pickSpecific('${e.id}')">تدريب عشوائي على التجربة</button></div></div></div>
+      <div class="content-grid">
+        <section class="panel"><h3><span class="num">01</span> الهدف · Aim</h3><div class="bilingual"><div class="lang-block lang-ar"><div class="lang-label">بالعربي</div><p>${e.aimAr}</p></div><div class="lang-block lang-en"><div class="lang-label">ENGLISH</div><p>${e.aimEn}</p></div></div></section>
+        <section class="panel"><h3><span class="num">02</span> شكل الجهاز · Apparatus Shape</h3><div class="bilingual"><div class="lang-block lang-ar"><div class="lang-label">وصف الشكل</div><p>${e.shapeAr}</p></div><div class="lang-block lang-en"><div class="lang-label">VISUAL DESCRIPTION</div><p>${e.shapeEn}</p></div></div></section>
+        <section class="panel full"><h3><span class="num">03</span> القوانين المستخدمة · Formulas</h3><div class="formula-list">${formulas}</div><table class="data-table" style="margin-top:12px"><thead><tr><th>الرمز / Symbol</th><th>المعنى / Meaning</th></tr></thead><tbody>${vars}</tbody></table></section>
+        <section class="panel"><h3><span class="num">04</span> الأدوات · Apparatus / Tools</h3><ul class="plain-list">${apparatus}</ul></section>
+        <section class="panel"><h3><span class="num">05</span> الوحدات · Units</h3><table class="data-table"><thead><tr><th>الكمية / Quantity</th><th>الوحدة / Unit</th></tr></thead><tbody>${units}</tbody></table></section>
+        <section class="panel full"><h3><span class="num">06</span> خطوات التنفيذ العملي · Practical Procedure</h3><div class="steps">${steps}</div></section>
+        <section class="panel full"><h3><span class="num">07</span> ملاحظات مهمة للامتحان · Exam Notes</h3>${notes}</section>
+        <section class="panel full"><h3><span class="num">✦</span> اربط التجربة في دماغك · Memory Link</h3><div class="bilingual"><div class="lang-block lang-ar"><div class="lang-label">جملة الحفظ</div><p><b>${e.keyAr}</b><br>${e.practical}</p></div><div class="lang-block lang-en"><div class="lang-label">QUICK RECALL</div><p><b>${e.keyEn}</b><br>${e.practical}</p></div></div></section>
+      </div>`;
+    window.scrollTo({top:0,behavior:'smooth'});
+  }
+  function renderCompare(){document.getElementById('compareBody').innerHTML=experiments.map(e=>`<tr><td>${e.titleAr}<br><small style="color:#6d7f96;direction:ltr;display:inline-block">${e.titleEn}</small></td><td>${e.shapeAr}</td><td>${e.aimAr}</td><td><b>${e.keyAr}</b><br><small>${e.keyEn}</small></td><td style="direction:ltr;text-align:left">${e.formulas[0][1]}</td></tr>`).join('');}
+  function renderQuiz(){const host=document.getElementById('quizQuestions');host.innerHTML=questions.map((q,i)=>`<div class="quiz-question" data-question="${i}"><h3>${i+1}. ${q.q}</h3><div class="options">${q.opts.map((o,j)=>`<button class="option" data-option="${j}" onclick="chooseAnswer(${i},${j})">${o}</button>`).join('')}</div><div class="quiz-feedback" id="feedback${i}"></div></div>`).join('');updateProgress();}
+  function chooseAnswer(i,j){if(quizGraded)return;quizAnswers[i]=j;const block=document.querySelector(`[data-question="${i}"]`);block.querySelectorAll('.option').forEach((b,k)=>b.classList.toggle('selected',k===j));updateProgress();}
+  function updateProgress(){document.getElementById('quizProgress').textContent=`${Object.keys(quizAnswers).length} / 6 مجاب`;}
+  function gradeQuiz(){if(Object.keys(quizAnswers).length!==6){toast('جاوب على الأسئلة الستة الأول.');return;}quizGraded=true;let score=0;questions.forEach((q,i)=>{const block=document.querySelector(`[data-question="${i}"]`);block.querySelectorAll('.option').forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add('correct');else if(quizAnswers[i]===j)b.classList.add('wrong');});const ok=quizAnswers[i]===q.a;if(ok)score++;document.getElementById('feedback'+i).textContent=(ok?'إجابة صحيحة. ':'الإجابة الصحيحة: '+q.opts[q.a]+'. ')+q.why;});document.getElementById('quizResult').innerHTML=`<div class="random-card"><small>نتيجتك</small><div class="score">${score} / 6</div><strong>${score===6?'ممتاز — تمييزك للتجارب مضبوط.':score>=4?'جيد جدًا — راجع الكلمات المفتاحية.':'راجع جدول المقارنة ثم أعد الاختبار.'}</strong></div>`;}
+  function resetQuiz(){quizAnswers={};quizGraded=false;document.getElementById('quizResult').innerHTML='';renderQuiz();}
+  function pickRandom(){const list=experiments.filter(e=>e.id!==lastRandom);const e=list[Math.floor(Math.random()*list.length)];lastRandom=e.id;const card=document.getElementById('randomCard');if(card)card.innerHTML=`<small>التجربة المسحوبة</small><strong>${e.titleAr}</strong><small>${e.titleEn}</small><div style="margin-top:9px;color:#315b8c;font-size:12px">الكلمة المفتاحية: ${e.keyAr}</div>`;toast('تم سحب تجربة عشوائية. حاول تسترجع خطواتها قبل فتح الشرح.');return e;}
+  function pickSpecific(id){lastRandom=id;const e=experiments.find(x=>x.id===id);const card=document.getElementById('randomCard');if(card)card.innerHTML=`<small>تجربة التدريب</small><strong>${e.titleAr}</strong><small>${e.titleEn}</small><div style="margin-top:9px;color:#315b8c;font-size:12px">الكلمة المفتاحية: ${e.keyAr}</div>`;showPage('quizPage');}
+  function openRandomDetails(){if(!lastRandom){toast('اسحب تجربة عشوائية الأول.');return;}openExperiment(lastRandom);}
+  function toast(msg){const el=document.getElementById('toast');el.textContent=msg;el.classList.add('show');clearTimeout(window.__toastTimer);window.__toastTimer=setTimeout(()=>el.classList.remove('show'),2600);}
+  renderCards();renderCompare();renderQuiz();
+  </script>
+</body>
+</html>
